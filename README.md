@@ -4,7 +4,7 @@ I build tools for AI agents and web apps that have to work outside a demo. Here 
 
 ## AutoEdit · An engineering harness for autonomous video editing
 
-Anyone can ask Claude to edit a video. Before I built AutoEdit, that could take hours and burn through an entire Claude session. **With AutoEdit, I got the first revision down to roughly 30 minutes on Claude Pro, using about 20% of the session’s usage allowance. Later revisions could take as little as 5 minutes.**
+Anyone can ask Claude to edit a video. Before I built AutoEdit, that could take hours and burn through an entire Claude session. **With AutoEdit, I got the first revision down to roughly 30 minutes on Claude Pro, using about 20% of the session’s usage allowance. Later revisions could take as little as 5 minutes.** All local video processing ran on hardware roughly nine years old.
 
 AutoEdit produces contact sheets and measures camera shake, soft focus, and noise. The agent turns its choices into a frame-level plan. The harness checks where cuts fall against the music and renders a review, reusing cached shots when it can. On the third version of one travel edit, the run report recorded **112 cached renders reused**. I've sold videos produced with the tool.
 
