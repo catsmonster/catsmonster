@@ -16,6 +16,12 @@ I wanted a group to be able to plan a trip, vote on decisions, and split expense
 
 In Secta, your device creates your identity, and group data is kept on members' devices. You can pair a second device with a QR code or recover from an encrypted backup. The interesting problem is what happens when people work offline: devices need to reconcile changes when they reconnect without treating one server as the owner of the group's history.
 
+The 19-second walkthrough follows a test group from setup to saving a hike plan, then reloads the app to check that the plan is still there.
+
+**[Secta walkthrough (MP4)](https://github.com/catsmonster/catsmonster/blob/main/media/secta-demo.mp4)**
+
+[![Secta’s Upcoming view showing the saved Sunrise hike test plan](media/secta-saved-plan.jpg)](https://github.com/catsmonster/catsmonster/blob/main/media/secta-demo.mp4)
+
 ## Public code
 
 - [Restaurant-app](https://github.com/catsmonster/Restaurant-app) · A React restaurant management app I originally built in 2019, with table and order workflows.
