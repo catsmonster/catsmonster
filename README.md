@@ -16,9 +16,13 @@ I wanted a group to be able to plan a trip, vote on decisions, and split expense
 
 In Secta, your device creates your identity, and group data is kept on members' devices. You can pair a second device with a QR code or recover from an encrypted backup. The interesting problem is what happens when people work offline: devices need to reconcile changes when they reconnect without treating one server as the owner of the group's history.
 
+**Share files without sacrificing quality.** Files go directly between devices when possible, without recompression. Secta strips metadata from shared media for privacy. Groups can configure a TURN relay for networks where devices can’t connect directly.
+
+**See what matters to you.** Highlights surfaces the group updates relevant to you, so you don’t have to sift through the whole conversation.
+
 The 19-second walkthrough follows a test group from setup to saving a hike plan, then reloads the app to check that the plan is still there.
 
-**[Secta walkthrough (MP4)](https://github.com/catsmonster/catsmonster/blob/main/media/secta-demo.mp4)**
+**[Download the Secta walkthrough (MP4)](https://raw.githubusercontent.com/catsmonster/catsmonster/main/media/secta-demo.mp4)**
 
 [![Secta’s Upcoming view showing the saved Sunrise hike test plan](media/secta-saved-plan.jpg)](https://github.com/catsmonster/catsmonster/blob/main/media/secta-demo.mp4)
 
