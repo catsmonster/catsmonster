@@ -20,6 +20,8 @@ In Secta, your device creates your identity, and group data is kept on members' 
 
 **See what matters to you.** Highlights surfaces the group updates relevant to you, so you don’t have to sift through the whole conversation.
 
+**The roadmap: make groups work better first.** I built Secta’s protocol from scratch around a focused goal: give groups something a WhatsApp-style chat thread doesn’t, a way to keep plans, decisions, and shared expenses organized as the group grows. The longer-term goal is to build more features and services on top of that same free infrastructure, shared by the people who use it.
+
 The 19-second walkthrough follows a test group from setup to saving a hike plan, then reloads the app to check that the plan is still there.
 
 **[Download the Secta walkthrough (MP4)](https://raw.githubusercontent.com/catsmonster/catsmonster/main/media/secta-demo.mp4)**
