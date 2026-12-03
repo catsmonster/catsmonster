@@ -1,16 +1,26 @@
-## Hi there 👋
+# Shakked Brand
 
-<!--
-**catsmonster/catsmonster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for AI agents and web apps that have to work outside a demo. Here are two projects and the problems that made me build them.
 
-Here are some ideas to get you started:
+## AutoEdit · An engineering harness for autonomous video editing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An editing agent can choose between two shots, but first it needs to see the footage, compare the takes, and know what changed after a revision. I built AutoEdit to give it that feedback.
+
+AutoEdit produces contact sheets and measures camera shake, soft focus, and noise. The agent turns its choices into a frame-level plan. The harness checks where cuts fall against the music and renders a review, reusing cached shots when it can. On the third version of one travel edit, the run report recorded **112 cached renders reused**. I've sold videos produced with the tool.
+
+**[Watch the 44-second walkthrough from a real edit](https://www.linkedin.com/feed/update/urn:li:activity:7534392755112800256/)**
+
+## Secta · Group coordination without a central account
+
+I wanted a group to be able to plan a trip, vote on decisions, and split expenses without making a hosted account the thing that owns the group.
+
+In Secta, your device creates your identity, and group data is kept on members' devices. You can pair a second device with a QR code or recover from an encrypted backup. The interesting problem is what happens when people work offline: devices need to reconcile changes when they reconnect without treating one server as the owner of the group's history.
+
+## Public code
+
+- [Restaurant-app](https://github.com/catsmonster/Restaurant-app) · A React restaurant management app I originally built in 2019, with table and order workflows.
+- [claude-quota-guard](https://github.com/catsmonster/claude-quota-guard) · A Claude Code plugin for pausing near usage limits and resuming after reset.
+
+*AutoEdit and Secta are portfolio showcases. Their source code is not included here.*
+
+[LinkedIn](https://www.linkedin.com/in/shakked-brand/)
