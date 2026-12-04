@@ -1,6 +1,6 @@
 # Shakked Brand
 
-I build tools for AI agents and web apps that have to work outside a demo. Here are two projects and the problems that made me build them.
+I build tools for AI agents and web apps that have to work outside a demo. Here are three projects and the problems that made me build them.
 
 ## AutoEdit · An engineering harness for autonomous video editing
 
@@ -28,11 +28,19 @@ The 19-second walkthrough follows a test group from setup to saving a hike plan,
 
 [![Secta’s Upcoming view showing the saved Sunrise hike test plan](media/secta-saved-plan.jpg)](https://github.com/catsmonster/catsmonster/blob/main/media/secta-demo.mp4)
 
+## Galvando · A marketplace tested with real sales
+
+I built Galvando, then used it to sell real items to real buyers. Their feedback showed me where the buying and selling experience could be clearer, and I used it to improve the app. I built and tested both sides of the marketplace, from listings and offers to messaging and appointment scheduling.
+
+I built it with an earlier generation of AI coding agents. Getting useful work out of them meant reviewing their changes closely, testing the buyer and seller flows myself, and stepping in to redirect them when they went off track.
+
+**[Browse the live marketplace](https://galvando.com/browse)** · No sign-in needed to browse.
+
 ## Public code
 
 - [Restaurant-app](https://github.com/catsmonster/Restaurant-app) · A React restaurant management app I originally built in 2019, with table and order workflows.
 - [claude-quota-guard](https://github.com/catsmonster/claude-quota-guard) · A Claude Code plugin for pausing near usage limits and resuming after reset.
 
-*AutoEdit and Secta are portfolio showcases. Their source code is not included here.*
+*AutoEdit, Secta, and Galvando are portfolio showcases. Their source code is not included here.*
 
 [LinkedIn](https://www.linkedin.com/in/shakked-brand/)
